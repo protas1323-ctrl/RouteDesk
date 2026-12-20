@@ -1,0 +1,21 @@
+RouteDesk 0.28.2 — сторонние компоненты
+
+Условия ниже применяются к соответствующим компонентам. Права, предоставленные их авторами, сохраняются. Дистрибутивы компонентов включены без изменения.
+
+Xray-core v26.11.9 — Mozilla Public License 2.0. Исходный код можно получить бесплатно по адресу https://github.com/XTLS/Xray-core/tree/v26.11.9
+Оригинальные сборки, включая исходные для этого выпуска файлы geoip.dat и geosite.dat в Xray-windows-32.zip и Xray-windows-64.zip — https://github.com/XTLS/Xray-core/releases/tag/v26.11.9
+Текст лицензии включён в программы и доступен по адресу https://www.mozilla.org/MPL/2.0/
+
+Данные Windows — GeoIP Lite и GeoSite из XTLS/Xray-rules-dat. IP data by IPinfo https://ipinfo.io/ . Данные собраны и преобразованы проектом XTLS. Авторы, источники и условия отдельных наборов указаны в geoip.txt и geosite.txt. Лицензия проекта GNU GPL v3 приведена в LICENSE.txt, условия MIT для инструментов GeoSite — в LICENSE-GeoSite.txt и LICENSE-GeoSite-inherit.txt.
+Полный проект и средства сборки без оплаты
+https://github.com/XTLS/Xray-rules-dat
+https://github.com/XTLS/Xray-rules-dat/tree/geoip
+https://github.com/XTLS/Xray-rules-dat/tree/geosite
+Включённые файлы данных, SHA-256
+geoip.dat 283119b5c7679d3cc9a750e1b6da693ecfd42e5d5036b57f0c2d0505f76e36f4
+geosite.dat daaae9760ab5e687845817967257a6e9883d42ac9c09f4b774a32bd5cb39b4d7
+
+Wintun — Copyright WireGuard LLC. Распространяется вместе с клиентом Windows на условиях Prebuilt Binaries License (core/LICENSE-Wintun). https://www.wintun.net/
+Node.js — MIT и лицензии зависимостей в Node-LICENSE.txt. https://nodejs.org/
+ZXing и ZXing.Net — Apache License 2.0, см. ZXing-LICENSE.txt. https://github.com/zxing/zxing и https://github.com/micjahn/ZXing.Net
+NSIS — https://nsis.sourceforge.io/License
