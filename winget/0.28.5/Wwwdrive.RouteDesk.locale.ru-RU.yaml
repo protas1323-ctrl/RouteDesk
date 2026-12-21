@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Wwwdrive.RouteDesk
+PackageVersion: 0.28.5
+PackageLocale: ru-RU
+Publisher: Wwwdrive
+PublisherUrl: https://github.com/protas1323-ctrl
+PackageName: RouteDesk
+PackageUrl: https://github.com/protas1323-ctrl/RouteDesk
+License: Freeware
+LicenseUrl: https://github.com/protas1323-ctrl/RouteDesk/blob/main/README.md
+ShortDescription: Бесплатный VPN-клиент с готовыми правилами маршрутизации для нейросетей, видео и российских сайтов.
+Description: Добавьте совместимую подписку и нажмите «Авто». RouteDesk сам распределяет трафик между серверами и прямым подключением. Для ChatGPT и Claude предусмотрены серверы в США с резервом в Индии, для других сайтов — европейские серверы. Российские сервисы по умолчанию подключаются напрямую. Доступ к серверам в комплект не входит.
+Tags:
+- network
+- routing
+- vpn
+ReleaseNotesUrl: https://github.com/protas1323-ctrl/RouteDesk/releases/tag/v0.28.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
