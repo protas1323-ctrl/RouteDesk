@@ -1,6 +1,6 @@
-RouteDesk 0.28.2 — сторонние компоненты
+RouteDesk · Windows 0.28.5 и Android 0.28.4 — сторонние компоненты
 
-Условия ниже применяются к соответствующим компонентам. Права, предоставленные их авторами, сохраняются. Дистрибутивы компонентов включены без изменения.
+Условия ниже применяются к соответствующим компонентам. Права, предоставленные их авторами, сохраняются. 
 
 Xray-core v26.11.9 — Mozilla Public License 2.0. Исходный код можно получить бесплатно по адресу https://github.com/XTLS/Xray-core/tree/v26.11.9
 Оригинальные сборки, включая исходные для этого выпуска файлы geoip.dat и geosite.dat в Xray-windows-32.zip и Xray-windows-64.zip — https://github.com/XTLS/Xray-core/releases/tag/v26.11.9
@@ -19,3 +19,6 @@ Wintun — Copyright WireGuard LLC. Распространяется вмест�
 Node.js — MIT и лицензии зависимостей в Node-LICENSE.txt. https://nodejs.org/
 ZXing и ZXing.Net — Apache License 2.0, см. ZXing-LICENSE.txt. https://github.com/zxing/zxing и https://github.com/micjahn/ZXing.Net
 NSIS — https://nsis.sourceforge.io/License
+
+Модуль RouteDesk AmneziaWG использует amneziawg-go v3.1.20261116 и другие библиотеки. Список зависимостей и условия распространения включены в AWG-LICENSES.txt.
+https://github.com/amnezia-vpn/amneziawg-go
