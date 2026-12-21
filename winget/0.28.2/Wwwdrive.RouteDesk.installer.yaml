@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Wwwdrive.RouteDesk
+PackageVersion: 0.28.2
+InstallerType: nullsoft
+Scope: machine
+ElevationRequirement: elevationRequired
+AppsAndFeaturesEntries:
+- DisplayName: RouteDesk
+  Publisher: Wwwdrive
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/protas1323-ctrl/RouteDesk/releases/download/v0.28.2/RouteDesk-0.28.2-x64.exe
+  InstallerSha256: A66B241E0350175BB1F4E72C55911A3ADEC3BCB7DC2588867425D0CC51A3F377
+- Architecture: x86
+  InstallerUrl: https://github.com/protas1323-ctrl/RouteDesk/releases/download/v0.28.2/RouteDesk-0.28.2-x86.exe
+  InstallerSha256: AB277A36739137E7CCBACEFCA7AB9BAA488DDFBF86D52149120491B639445AAE
+ManifestType: installer
+ManifestVersion: 1.28.0
